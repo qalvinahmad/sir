@@ -1,0 +1,29 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="sir icon"></p>
+<h1 align="center">sir</h1>
+<p align="center">A screenshot editor that turns captures into step-by-step guides.</p>
+
+<p align="center"><img src="assets/screen-1.png" width="820" alt="Editor"></p>
+
+> The editor and guides are tested in Chromium. The macOS capture layer has not been compiled or run, and there is no download.
+
+## Features
+
+- Guides written from clicks, window titles and on-screen text
+- Redaction and annotation
+- Markdown, HTML and PDF export
+- No AI unless you turn it on
+
+## Screens
+
+<p align="center">
+<img src="assets/screen-2.png" width="410" alt="Guide">
+<img src="assets/screen-3.png" width="410" alt="Dark theme">
+</p>
+
+## Stack
+
+Rust, Tauri, React.
+
+## Source
+
+The code is in a private repository.
