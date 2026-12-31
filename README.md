@@ -6,6 +6,8 @@
 
 > The editor and guides are tested in Chromium. The macOS capture layer has not been compiled or run, and there is no download.
 
+**[Live demo](https://sir-landing-one.vercel.app)**
+
 ## Features
 
 - Guides written from clicks, window titles and on-screen text
